@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://1cupbqluxbxo"]
 
-[ext_resource type="PackedScene" uid="uid://fcfvs6lptyxx" path="res://addons/fpscharactercontroller/examples/example_player.tscn" id="1_wb7j6"]
-[ext_resource type="Script" uid="uid://n4dp0ylojn33" path="res://addons/fpscharactercontroller/examples/Interactive/example_interaction.gd" id="2_ieofv"]
+[ext_resource type="PackedScene" uid="uid://fcfvs6lptyxx" path="res://addons/fps_character_controller/examples/example_player.tscn" id="1_wb7j6"]
+[ext_resource type="Script" uid="uid://n4dp0ylojn33" path="res://addons/fps_character_controller/examples/Interactive/example_interaction.gd" id="2_ieofv"]
+
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_4wuf8"]
 size = Vector2(20, 20)
