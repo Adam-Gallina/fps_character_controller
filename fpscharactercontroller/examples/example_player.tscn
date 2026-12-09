@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://fcfvs6lptyxx"]
+
+[ext_resource type="Script" uid="uid://cf00ih2puy8eq" path="res://addons/fpscharactercontroller/scripts/fps_character_controller.gd" id="1_c8ujf"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_onrkg"]
+
+[node name="ExamplePlayer" type="CharacterBody3D" unique_id=923322504 groups=["Actor"]]
+process_mode = 3
+collision_layer = 16
+script = ExtResource("1_c8ujf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=709678693]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_onrkg")
